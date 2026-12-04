@@ -1,0 +1,47 @@
+.container{
+    display: grid;
+    background-color: aqua;
+    grid-template-areas: 
+    "h h h h"
+    "sb c c c"
+    "f f f f";
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: auto;
+    gap: 10px;
+
+}
+
+.header{
+    grid-area: h;
+    height: 100px;
+    text-align: center;
+    background-color: orange;
+}
+
+.sidebar{
+    grid-area: sb;
+    height: 90vh;
+    background-color: bisque;
+}
+
+.sidebar p{
+    text-align: center;
+}
+.content{
+    grid-area: c;
+    background-color: blueviolet;
+}
+
+.container p{
+    text-align: center;
+}
+.footer{
+    grid-area: f;
+    height: 100px;
+    background-color: red;
+}
+
+.footer p{
+    margin: 0;
+    text-align: center;
+}
