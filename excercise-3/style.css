@@ -1,0 +1,26 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 10px;
+    background-color: blanchedalmond;
+}
+
+.img1 img{
+    height: auto;
+    width: 100%;
+}
+
+.img2 img{
+    height: auto;
+    width: 100%;
+}
+
+.img3 img{
+    height: auto;
+    width: 100%;
+}
+
+.img4 img{
+    height: auto;
+    width: 100%;
+}
