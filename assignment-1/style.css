@@ -1,0 +1,50 @@
+.container{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    grid-template-rows: 100px 100px 100px;
+    /* background-color: rgb(173, 111, 231); */
+    gap: 10px;
+    grid-area: ;
+    /* height: 100px; */
+}
+
+.colm1{
+    background-color: rgb(114, 70, 12);
+    /* height: auto; */
+}
+
+.colm2{
+    background-color: aqua;
+    /* height: auto; */
+}
+
+.colm3{
+    background-color: bisque;
+    /* height: auto; */
+}
+
+
+.row1{
+    background-color: red;
+}
+
+.row2{
+    background-color: blue;
+}
+
+.row3{
+    background-color: greenyellow;
+}
+
+.row4{
+    background-color: cadetblue;
+}
+
+.row5{
+    background-color: black;
+    color: white;
+}
+
+.row6{
+    background-color: rgb(231, 145, 145);
+}
